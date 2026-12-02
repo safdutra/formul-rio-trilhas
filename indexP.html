@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de inscrição | Programa Trilhas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pagina">
+
+    <!-- Lado esquerdo: formulário -->
+    <section class="painel-formulario">
+      <div class="conteudo">
+        <h1>Formulário de inscrição</h1>
+        <p class="descricao">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+
+        <form id="formulario" novalidate>
+          <h2 class="secao">Informações do participante</h2>
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+          </div>
+
+          <div class="campo">
+            <label for="nascimento">Data de nascimento</label>
+            <input type="text" id="nascimento" name="nascimento" placeholder="dd/mm/aaaa" maxlength="10">
+            <span class="erro" id="erro-nascimento"></span>
+          </div>
+
+          <div class="campo">
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14">
+            <span class="erro" id="erro-cpf"></span>
+          </div>
+
+          <div class="campo">
+            <label for="sexo">Sexo</label>
+            <select id="sexo" name="sexo">
+              <option value="" disabled selected>Selecione</option>
+              <option>Feminino</option>
+              <option>Masculino</option>
+              <option>Outro</option>
+              <option>Prefiro não informar</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="text" id="email" name="email" placeholder="nome@email.com">
+            <span class="erro" id="erro-email"></span>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+            <span class="erro" id="erro-telefone"></span>
+          </div>
+
+          <label class="termos">
+            <input type="checkbox" id="termos" name="termos">
+            <span>Declaro que li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>.</span>
+          </label>
+
+          <div class="botoes">
+            <button type="reset" class="btn btn-cancelar">Cancelar</button>
+            <button type="submit" class="btn btn-inscricao">Realizar inscrição</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Lado direito: imagem azul -->
+    <aside class="painel-imagem">
+      <!-- Exporte a ilustração do Figma e descomente a linha abaixo -->
+      <!-- <img class="ilustracao" src="img/ilustracao.png" alt="Ilustração de um estudante com notebook"> -->
+      <div class="logo">
+        <span class="logo-trilhas">trilhas</span>
+        <span class="logo-divisor"></span>
+        <span class="logo-inova">INOVA<small>Maranhão</small></span>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
